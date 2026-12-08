@@ -1,0 +1,435 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
+ * Serving Flask app 'app'
+ * Debug mode: on
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
+ * Serving Flask app 'app'
+ * Debug mode: on
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.126:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 125-420-840
+127.0.0.1 - - [01/Dec/2026 12:00:48] "POST /api/generate HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 12:01:00] "GET /api/llm-status HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.126:5000
+Press CTRL+C to quit
+127.0.0.1 - - [01/Dec/2026 12:03:48] "POST /api/generate HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.126:5000
+Press CTRL+C to quit
+[LLM] nl_to_assert ▶ 输入: 状态码是 200
+[LLM] ▶ 调用开始  provider=ollama  model=qwen2.5:7b  url=http://localhost:11434
+[LLM] ▶ Prompt: [system] 你是一个 pytest 测试断言生成专家。用户会用自然语言描述对 HTTP 接口响应的断言要求，你需要生成有效的 Python assert 语句。
+
+变量约定:
+- resp: requests.Response 对象，可用 resp.status_code / resp.headers / resp.elapsed / resp.text
+- data: resp.json() 解析后的 di... | [user] 【接口上下文】
+PUT /body/mul/v1/{item_id}
+描述: Update Item
+参数:
+  - item_id (path, any)
+  - q (query, any)
+响应结构:{
+  "200": {
+    "description": "Successful Response",
+    "schema": {}
+  },
+  "422": {
+    "desc...
+[LLM] ✖ 调用失败  耗时=0.00s  error=HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+[LLM] nl_to_assert ✖ LLM 返回 None
+127.0.0.1 - - [01/Dec/2026 12:05:31] "POST /api/generate HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 12:08:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 12:08:17] "POST /api/load HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 12:08:17] "GET /api/llm-status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 12:08:19] "POST /api/endpoint-details HTTP/1.1" 200 -
+[LLM] nl_to_assert ▶ 输入: 状态码是 200
+响应时间小于 1 秒
+响应头包含 json
+[LLM] ▶ 调用开始  provider=ollama  model=qwen2.5:7b  url=http://localhost:11434
+[LLM] ▶ Prompt: [system] 你是一个 pytest 测试断言生成专家。用户会用自然语言描述对 HTTP 接口响应的断言要求，你需要生成有效的 Python assert 语句。
+
+变量约定:
+- resp: requests.Response 对象，可用 resp.status_code / resp.headers / resp.elapsed / resp.text
+- data: resp.json() 解析后的 di... | [user] 【接口上下文】
+GET /path/items2/{item_id}
+描述: Read Items
+参数:
+  - item_id (path, any)
+响应结构:{
+  "200": {
+    "description": "Successful Response",
+    "schema": {}
+  },
+  "422": {
+    "description": "Validatio...
+[LLM] ✖ 调用失败  耗时=0.00s  error=HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+[LLM] nl_to_assert ✖ LLM 返回 None
+127.0.0.1 - - [01/Dec/2026 12:08:23] "POST /api/run HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+ * Serving Flask app 'app'
+ * Debug mode: off
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.126:5000
+Press CTRL+C to quit
+[LLM] nl_to_assert ▶ 输入: 状态码是 200
+[LLM] ▶ 调用开始  provider=ollama  model=qwen2.5:7b  url=http://localhost:11434
+[LLM] ▶ Prompt:
+  [system] 你是一个 pytest 测试断言生成专家。用户会用自然语言描述对 HTTP 接口响应的断言要求，你需要生成有效的 Python assert 语句。
+
+变量约定:
+- resp: requests.Response 对象，可用 resp.status_code / resp.headers / resp.elapsed / resp.text
+- data: resp.json() 解析后的 dict/list
+
+规则:
+1. 只输出 assert 语句，每行一个，不要解释，不要 markdown 代码块标记
+2. 断言必须包含有意义的错误信息，用 f-string
+3. 字段访问用 data['field'] 或 data.get('field')，嵌套字段用 data['a']['b']
+4. 响应时间单位是秒，resp.elapsed.total_seconds()
+5. Content-Type 检查用 'application/json' in resp.headers.get('Content-Type', '')
+6. 如果用户输入是代码而不是自然语言，直接原样返回
+
+  [user] 【接口上下文】
+PUT /body/mul/v1/{item_id}
+描述: Update Item
+参数:
+  - item_id (path, any)
+  - q (query, any)
+响应结构:{
+  "200": {
+    "description": "Successful Response",
+    "schema": {}
+  },
+  "422": {
+    "description": "Validation Error",
+    "schema": {
+      "properties": {
+        "detail": {
+          "items": {
+            "properties": {
+              "loc": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ]
+                },
+                "type": "array",
+                "title": "Location"
+              },
+              "msg": {
+                "type": "string",
+                "title": "Message"
+              },
+              "type": {
+                "type": "string",
+                "title": "E
+
+请把以下自然语言断言转成 pytest assert 语句，每行一个:
+
+状态码是 200
+[LLM] ✖ 调用失败  耗时=0.00s  error=HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+[LLM] nl_to_assert ✖ LLM 返回 None
+127.0.0.1 - - [01/Dec/2026 12:21:03] "POST /api/generate HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
+127.0.0.1 - - [01/Dec/2026 12:22:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 12:22:01] "GET /api/llm-status HTTP/1.1" 200 -
+[LLM] nl_to_assert ▶ 输入: 状态码是 200
+[LLM] ▶ 调用开始  provider=ollama  model=qwen2.5:7b  url=http://localhost:11434
+[LLM] ▶ Prompt:
+  [system] 你是一个 pytest 测试断言生成专家。用户会用自然语言描述对 HTTP 接口响应的断言要求，你需要生成有效的 Python assert 语句。
+
+变量约定:
+- resp: requests.Response 对象，可用 resp.status_code / resp.headers / resp.elapsed / resp.text
+- data: resp.json() 解析后的 dict/list
+
+规则:
+1. 只输出 assert 语句，每行一个，不要解释，不要 markdown 代码块标记
+2. 断言必须包含有意义的错误信息，用 f-string
+3. 字段访问用 data['field'] 或 data.get('field')，嵌套字段用 data['a']['b']
+4. 响应时间单位是秒，resp.elapsed.total_seconds()
+5. Content-Type 检查用 'application/json' in resp.headers.get('Content-Type', '')
+6. 如果用户输入是代码而不是自然语言，直接原样返回
+
+  [user] 【接口上下文】
+PUT /body/mul/v1/{item_id}
+描述: Update Item
+参数:
+  - item_id (path, any)
+  - q (query, any)
+响应结构:{
+  "200": {
+    "description": "Successful Response",
+    "schema": {}
+  },
+  "422": {
+    "description": "Validation Error",
+    "schema": {
+      "properties": {
+        "detail": {
+          "items": {
+            "properties": {
+              "loc": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ]
+                },
+                "type": "array",
+                "title": "Location"
+              },
+              "msg": {
+                "type": "string",
+                "title": "Message"
+              },
+              "type": {
+                "type": "string",
+                "title": "E
+
+请把以下自然语言断言转成 pytest assert 语句，每行一个:
+
+状态码是 200
+[LLM] ✖ 调用失败  耗时=0.01s  error=HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+[LLM] nl_to_assert ✖ LLM 返回 None
+127.0.0.1 - - [01/Dec/2026 12:22:09] "POST /api/generate HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.3.126:5001
+Press CTRL+C to quit
+[LLM] nl_to_assert ▶ 输入: 状态码是 200
+[LLM] ▶ 调用开始  provider=ollama  model=qwen2.5:7b  url=http://localhost:11434
+[LLM] ▶ Prompt:
+  [system] 你是一个 pytest 测试断言生成专家。用户会用自然语言描述对 HTTP 接口响应的断言要求，你需要生成有效的 Python assert 语句。
+
+变量约定:
+- resp: requests.Response 对象，可用 resp.status_code / resp.headers / resp.elapsed / resp.text
+- data: resp.json() 解析后的 dict/list
+
+规则:
+1. 只输出 assert 语句，每行一个，不要解释，不要 markdown 代码块标记
+2. 断言必须包含有意义的错误信息，用 f-string
+3. 字段访问用 data['field'] 或 data.get('field')，嵌套字段用 data['a']['b']
+4. 响应时间单位是秒，resp.elapsed.total_seconds()
+5. Content-Type 检查用 'application/json' in resp.headers.get('Content-Type', '')
+6. 如果用户输入是代码而不是自然语言，直接原样返回
+
+  [user] 【接口上下文】
+PUT /body/mul/v1/{item_id}
+描述: Update Item
+参数:
+  - item_id (path, any)
+  - q (query, any)
+响应结构:{
+  "200": {
+    "description": "Successful Response",
+    "schema": {}
+  },
+  "422": {
+    "description": "Validation Error",
+    "schema": {
+      "properties": {
+        "detail": {
+          "items": {
+            "properties": {
+              "loc": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ]
+                },
+                "type": "array",
+                "title": "Location"
+              },
+              "msg": {
+                "type": "string",
+                "title": "Message"
+              },
+              "type": {
+                "type": "string",
+                "title": "Error Type"
+              },
+              "input": {
+                "title": "Input"
+              },
+              "ctx": {
+                "type": "object",
+                "title": "Context"
+              }
+            },
+            "type": "object",
+            "required": [
+              "loc",
+              "msg",
+              "type"
+            ],
+            "title": "ValidationError"
+          },
+          "type": "array",
+          "title": "Detail"
+        }
+      },
+      "type": "object",
+      "title": "HTTPValidationError"
+    }
+  }
+}
+
+请把以下自然语言断言转成 pytest assert 语句，每行一个:
+
+状态码是 200
+[LLM] ✖ 调用失败  耗时=0.00s  error=HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+[LLM] nl_to_assert ✖ LLM 返回 None
+127.0.0.1 - - [01/Dec/2026 12:23:10] "POST /api/generate HTTP/1.1" 200 -
+[LLM] nl_to_assert ▶ 输入: 状态码是 200
+响应时间小于 1 秒
+响应头包含 json
+data 是对象
+data.name 字段是 string
+data.price 字段是 float 值是 50.2
+data.tax 字段是 数字
+data.tags 字段是 数组
+data.name 字段的值是Foo
+[LLM] ▶ 调用开始  provider=openai  model=deepseek-v4-flash-vision-exp  url=https://api.deepseek.com
+[LLM] ▶ Prompt:
+  [system] 你是一个 pytest 测试断言生成专家。用户会用自然语言描述对 HTTP 接口响应的断言要求，你需要生成有效的 Python assert 语句。
+
+变量约定:
+- resp: requests.Response 对象，可用 resp.status_code / resp.headers / resp.elapsed / resp.text
+- data: resp.json() 解析后的 dict/list
+
+规则:
+1. 只输出 assert 语句，每行一个，不要解释，不要 markdown 代码块标记
+2. 断言必须包含有意义的错误信息，用 f-string
+3. 字段访问用 data['field'] 或 data.get('field')，嵌套字段用 data['a']['b']
+4. 响应时间单位是秒，resp.elapsed.total_seconds()
+5. Content-Type 检查用 'application/json' in resp.headers.get('Content-Type', '')
+6. 如果用户输入是代码而不是自然语言，直接原样返回
+
+  [user] 【接口上下文】
+GET /res/body/update/v1/items/{item_id}
+描述: Read Item
+参数:
+  - item_id (path, any)
+响应结构:{
+  "200": {
+    "description": "Successful Response",
+    "schema": {
+      "properties": {
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Description"
+        },
+        "price": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Price"
+        },
+        "tax": {
+          "type": "number",
+          "title": "Tax",
+  
+
+请把以下自然语言断言转成 pytest assert 语句，每行一个:
+
+状态码是 200
+响应时间小于 1 秒
+响应头包含 json
+data 是对象
+data.name 字段是 string
+data.price 字段是 float 值是 50.2
+data.tax 字段是 数字
+data.tags 字段是 数组
+data.name 字段的值是Foo
+[LLM] ◀ 调用完成  耗时=6.46s  响应长度=1137
+[LLM] ◀ Response:
+assert resp.status_code == 200, f"期望状态码 200，实际 {resp.status_code}，响应内容: {resp.text[:200]}"
+assert resp.elapsed.total_seconds() < 1, f"响应时间过长: {resp.elapsed.total_seconds()}s，期望小于 1s"
+assert 'application/json' in resp.headers.get('Content-Type', ''), f"Content-Type 不包含 json，实际: {resp.headers.get('Content-Type')}"
+assert isinstance(data, dict), f"期望 data 是对象(dict)，实际类型: {type(data).__name__}"
+assert isinstance(data.get('name'), str), f"期望 data['name'] 是 string，实际: {type(data.get('name')).__name__}, 值: {data.get('name')}"
+assert isinstance(data.get('price'), float), f"期望 data['price'] 是 float，实际: {type(data.get('price')).__name__}, 值: {data.get('price')}"
+assert data.get('price') == 50.2, f"期望 data['price'] 等于 50.2，实际: {data.get('price')}"
+assert isinstance(data.get('tax'), (int, float)) and not isinstance(data.get('tax'), bool), f"期望 data['tax'] 是数字，实际: {type(data.get('tax')).__name__}, 值: {data.get('tax')}"
+assert isinstance(data.get('tags'), list), f"期望 data['tags'] 是数组(list)，实际: {type(data.get('tags')).__name__}, 值: {data.get('tags')}"
+assert data.get('name') == 'Foo', f"期望 data['name'] 等于 'Foo'，实际: {data.get('name')}"
+[LLM] nl_to_assert ◀ 输出:
+assert resp.status_code == 200, f"期望状态码 200，实际 {resp.status_code}，响应内容: {resp.text[:200]}"
+assert resp.elapsed.total_seconds() < 1, f"响应时间过长: {resp.elapsed.total_seconds()}s，期望小于 1s"
+assert 'application/json' in resp.headers.get('Content-Type', ''), f"Content-Type 不包含 json，实际: {resp.headers.get('Content-Type')}"
+assert isinstance(data, dict), f"期望 data 是对象(dict)，实际类型: {type(data).__name__}"
+assert isinstance(data.get('name'), str), f"期望 data['name'] 是 string，实际: {type(data.get('name')).__name__}, 值: {data.get('name')}"
+assert isinstance(data.get('price'), float), f"期望 data['price'] 是 float，实际: {type(data.get('price')).__name__}, 值: {data.get('price')}"
+assert data.get('price') == 50.2, f"期望 data['price'] 等于 50.2，实际: {data.get('price')}"
+assert isinstance(data.get('tax'), (int, float)) and not isinstance(data.get('tax'), bool), f"期望 data['tax'] 是数字，实际: {type(data.get('tax')).__name__}, 值: {data.get('tax')}"
+assert isinstance(data.get('tags'), list), f"期望 data['tags'] 是数组(list)，实际: {type(data.get('tags')).__name__}, 值: {data.get('tags')}"
+assert data.get('name') == 'Foo', f"期望 data['name'] 等于 'Foo'，实际: {data.get('name')}"
+127.0.0.1 - - [01/Dec/2026 12:23:54] "POST /api/run HTTP/1.1" 200 -
